@@ -1,0 +1,42 @@
+# Local .terraform directories
+**/.terraform/
+.terraform/
+*.exe
+
+# .tfstate files
+*.tfstate
+.tfstate.
+*.tfstate.backup
+*.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files, which are likely to contain sensitive data
+*.tfvars
+*.tfvars.json
+
+# Ignore saved plan files
+*.tfplan
+*.tfplan.json
+
+# Ignore environment / secret files
+.env
+.env.*
+*.pem
+*.key
+
+# Ignore override files if any
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Include override files you do wish to add to version control using negated !
+# !override.tf
+# !override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
